@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gramo Joy primary school</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Gramo Joy <span>primary school</span></a>
+            <ul class="nav-menu"id="nav-menu">
+                <li ><a href="homepage.html" >Home</a></li>
+                <li><a href="about.htm" >About </a></li>
+                <li><a href="program.html">Programs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div> 
+        </div>
+    </nav>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu')
+
+        hamburger.addEventListener('click',() =>{
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        })
+    </script>
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Gramo Joy Primary School.</h1>
+                <p>We Strive To Excel.</p>
+               
+            </div>
+        </section>
+        <section id="about" class="about-section">
+            <h2>About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p><span>Gramo Joy Primary School </span> comprises a group of schools spred across the country. Our pioneer institution is in Mukuru Kwa Njenga and we have two other branches in Kitengela and Makindu.These educational instiutions are centers of excellence.</p>
+
+                </div>
+                <div class="about-features">
+                    <div class="feature">
+                        <h3>Qualified Teachers</h3>
+                        <p>Experienced and passionate educators</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Modern Facilities</h3>
+                        <p>State-of-the-art classrooms and labs</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Holistic Development</h3>
+                        <p>Focus on academic and personal growth</p>
+                    </div>
+                    <div class="button">
+                         <a href="about.htm" ><span>Learn More</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="programs" class="programs-section">
+            <h2>Our Programs</h2>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <h3>Early Years</h3>
+                    <p>Ages 4-6</p>
+                </div>
+                <div class="program-card">
+                    <h3>Primary Education</h3>
+                    <p>Grades 1-6</p>
+                </div>
+                <div class="program-card">
+                    <h3>After School Activities</h3>
+                    <p>Sports & Arts</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="philosophy">
+        <div class="words">
+            <h1>Our Education philosopyhy</h1>
+            <p>At Gramo Joy Group of Schools, we are committed to nurturing academic excellence while also focusing on refining the unique talent of each student. <br>Our curriculum is designed to not only meeet the highest educational standards but also to encourage creativity, critical thinking and a love for learning. We believe that every child has the potential to excel in academic and in their individual talents, whether in the arts, sports or other areas of interest.</p>
+        </div>
+    </section>
+     <section class="school-mission">
+            <div class="mission">
+                <h2>School Mission</h2>
+                <p>"To provide quality education that is geared towards achieving desirable academic performance and self-reliance."</p>
+                <div class="mission-image"></div>
+            </div>
+            <div class="vision">
+                <h2>School Vision.</h2>
+                <p>"A world class learning institution which gauranties the success of its students."</p>
+              <div class="vision-image"></div>
+            </div>
+        </section>
+
+   <footer class="site-footer">
+        <div class="footer-container">
+            <div>
+                <h3>about Gramo Joy</h3>
+                <p>Gramo joy primary schools are centers of excellence, nurturing young minds across Mukuru Kwa Njenga,Kitengela and Makindu</p>
+            </div>
+
+            <div class="footer-contact">
+                <h3>contact Us</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i>+254 722866475</li>
+                    <li><i class="fas fa-envelope"></i>info@gramojoy.ac.ke</li>
+                    <li><i class="fas fa-map-marker-alt"></i>Mukuru Kwa Njenga, Nairobi</li>
+                </ul>
+            </div>
+
+            <div class="social-media">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-link" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"class="social-link" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#"class="social-link" aria-label="whatsapp"><i class="fab fa-twitter"></i></a>
+                    <a href="#"class="social-link" aria-label="twitter"><i class="fab fa-Whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy;<span id="year"></span>Gramo JOy Primary School.All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

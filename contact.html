@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Gramo Joy <span>primary school</span></a>
+            <ul class="nav-menu"id="nav-menu">
+                <li ><a href="homepage.html" >Home</a></li>
+                <li><a href="about.htm" >About </a></li>
+                <li><a href="program.html">Programs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div> 
+        </div>
+    </nav>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu')
+
+        hamburger.addEventListener('click',() =>{
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        })
+    </script>
+
+    
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>contact us</h1>
+            <p>We Strive To Excel.</p> 
+        </div>
+    </section>
+    <section class="header-section">
+        <div class="header-info">
+            <h2>Get in touch</h2>
+            <div class="header-item">
+                <div class="icon"></div>
+                <div>
+                    <strong>Address</strong><br>
+                 <p>Nairobi, Embakasi, Mukuru Kwa Njenga</p>
+                </div>
+            </div>
+
+            <div class="header-item">
+                <div class="icon"></div>
+                <div>
+                    <strong>phone number</strong><br>
+                    <p>+254 722866475</p>
+                </div>
+            </div>
+            <div class="header-item">
+                <div class="icon"></div>
+                <div>
+                    <strong>E-mail</strong><br>
+                    <p>gramojoy27@gmail.com</p>
+                    
+                </div> 
+            </div>
+            <div class="social-media1">
+            <div class="header-item">
+                <div class="icon1"></div>
+                <div>
+                    <strong>youtube</strong><br>
+                    <p><a href=""></a></p>
+                </div>
+            </div>
+            
+            <div class="header-item">
+                <div class="icon1"></div>
+                <div>
+                    <strong>instagram</strong><br>
+                    <p><a href=""></a></p>
+                </div>
+            </div>
+            
+            <div class="header-item">
+                <div class="icon1"></div>
+                <div>
+                    <strong>facebook</strong><br>
+                    <p><a href=""></a></p>
+                </div>
+            </div>
+        </div>
+    <section class="map-section">
+        <div class="map">
+        <h1>map</h1>
+        </div>
+    </section>
+    </section>
+    
+
+
+ <footer class="site-footer">
+        <div class="footer-container">
+            <div>
+                <h3>about Gramo Joy</h3>
+                <p>Gramo joy primary schools are centers of excellence, nurturing young minds across Mukuru Kwa Njenga,Kitengela and Makindu</p>
+            </div>
+
+            <div class="footer-contact">
+                <h3>contact Us</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i>+254 722866475</li>
+                    <li><i class="fas fa-envelope"></i>info@gramojoy.ac.ke</li>
+                    <li><i class="fas fa-map-marker-alt"></i>Mukuru Kwa Njenga, Nairobi</li>
+                </ul>
+            </div>
+
+            <div class="social-media">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-link" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"class="social-link" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#"class="social-link" aria-label="whatsapp"><i class="fab fa-twitter"></i></a>
+                    <a href="#"class="social-link" aria-label="twitter"><i class="fab fa-Whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy;<span id="year"></span>Gramo JOy Primary School.All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
